@@ -1,47 +1,37 @@
-[h1]Victoria 3 Timeline Mod[/h1]
-[i]Alternate history start dates & economic fixes[/i]
+*Victoria 3 Timeline Mod*  
+_Alternate history start dates & economic fixes_
 
-[h2]Overview[/h2]
+**Overview**  
 A lightweight mod offering new historical start dates with simplified setup:
-[list]
-[*] Custom timeline scenarios (WIP)
-[*] [b]1-year economic boost[/b] at game start
-[*] Designed for accessibility and compatibility
-[*] Multiple start dates planned
-[/list]
+- Custom timeline scenarios (WIP)
+- ****1-year economic boost**** at game start
+- Designed for accessibility and compatibility
+- Multiple start dates planned
 
-[h2]Essential Companion Mod[/h2]
-[u]Required to fix Victoria 3's AI construction issues:[/u]
-[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3227982912]Auto-Expand Buildings & Construction[/url]
+**Essential Companion Mod**  
+__Required to fix Victoria 3's AI construction issues:__  
+[Auto-Expand Buildings & Construction](https://steamcommunity.com/sharedfiles/filedetails/?id=3227982912)
 
-[h2]Recommended Mods[/h2]
-[list]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3066163472]Dynamic Homelands[/url] [b]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3167793553]Dynamic Cultures[/url] [b]
-[/list]
+**Recommended Mods**  
+- [Dynamic Homelands](https://steamcommunity.com/sharedfiles/filedetails/?id=3066163472)
+- [Dynamic Cultures](https://steamcommunity.com/sharedfiles/filedetails/?id=3167793553)
 
-[h2]Current Status[/h2]
-[list]
-[*] [b]Early development[/b] - expect balance issues
-[*] Gradually adding more timelines
-[*] Basic scripting implementation
-[/list]
+**Current Status**  
+- ****Early development**** - expect balance issues
+- Gradually adding more timelines
+- Basic scripting implementation
 
-[h2]Feedback & Support[/h2]
+**Feedback & Support**  
 Contribute through:
-[list]
-[*] [url=https://github.com/FizCap/Victoria3Timeline]GitHub Issues & Contributions[/url]
-[*] Steam comments section
-[/list]
-[i](Note: Still learning modding - simple suggestions preferred!)[/i]
+- [GitHub Issues & Contributions](https://github.com/FizCap/Victoria3Timeline)
+- Steam comments section  
+_(Note: Still learning modding - simple suggestions preferred!)_
 
-[h2]Credits[/h2]
+**Credits**  
 Special thanks to:
-[list]
-[*] 1230james, Nosfer, CaelReader, Bahmut, CaesarVincens
-[*] Victoria 3 Modding Co-Op: [url=https://discord.gg/HNvyZJQxEV]Discord[/url]
-[*] EU4 Converter: [url=https://github.com/ParadoxGameConverters/EU4ToVic3]GitHub[/url]
-[/list]
+- 1230james, Nosfer, CaelReader, Bahmut, CaesarVincens
+- Victoria 3 Modding Co-Op: [Discord](https://discord.gg/HNvyZJQxEV)
+- EU4 Converter: [GitHub](https://github.com/ParadoxGameConverters/EU4ToVic3)
 
-[hr]
-[i]Note: Prioritizes playability over historical accuracy. Save compatibility not guaranteed between versions.[/i]
+---
+_Note: Prioritizes playability over historical accuracy. Save compatibility not guaranteed between versions._
