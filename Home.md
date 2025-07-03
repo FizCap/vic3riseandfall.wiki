@@ -30,8 +30,7 @@ Contribute through:
 
 ## Frequently Asked Questions
 - [📚 Mod Wiki & FAQ](https://github.com/FizCap/Victoria3Timeline/wiki)
-- [⚠️ Known Issues List](https://github.com/FizCap/Victoria3Timeline/wiki/Known-Issues)
-- [⬇️ Installation Guide](https://github.com/FizCap/Victoria3Timeline/wiki/Installation-Guide)
+- [⚠️ Known Issues List](https://github.com/FizCap/Victoria3Timeline/issues)
 
 ## Credits
 Special thanks to:
