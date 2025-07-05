@@ -8,7 +8,7 @@ Lightweight mod featuring new historical start dates with simplified setup:
 - Designed for accessibility and compatibility
 - Multiple start dates planned
 
-## Essential Companion Mod
+## Recommended Companion Mod
 **Required to fix Victoria 3's AI construction issues:**  
 [Auto-Expand Buildings & Construction](https://steamcommunity.com/sharedfiles/filedetails/?id=3227982912)
 
